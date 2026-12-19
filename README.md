@@ -19,7 +19,7 @@ I pacchetti v3 usano l'accordo degli aggettivi: servono l'app 0.1.2-test o succe
 
 | Gioco | Versione del gioco | Lingua | Pacchetto |
 | --- | --- | --- | --- |
-| Ultima 8 Pagan | release 88, serial 840726 | Italiano | `pagan-it.zip` |
+| Ultima 8 Pagan | release 1, serial 427669 | Italiano | `pagan-it.zip` |
 
 
 Il testo originale di Ultima 8 pagan viene dal codice sorgente pubblicato da Microsoft con licenza MIT nel 2025 ([historicalsource](https://github.com/historicalsource)). Ogni pacchetto contiene la nota MIT in `LICENSE.txt`.
@@ -38,22 +38,8 @@ Ogni pacchetto è uno zip normale, senza password: chiunque può aprirlo e contr
 
 | File | Contenuto |
 | --- | --- |
-| `pack.json` | Gioco, release, serial, lingua, versione del pacchetto e autori |
-| `strings_<lingua>.json` | I testi tradotti |
-| `LEGGIMI.txt` | Questa nota in breve |
-| `LICENSE.txt` | La nota MIT del sorgente e la licenza della traduzione |
+| `traduzione.csv` | I testi tradotti |
 
 `index.json` è l'elenco che legge l'app: per ogni pacchetto riporta l'indirizzo e l'impronta SHA-256.
-
-## Come si pubblica un pacchetto
-
-Con i tool del repository dell'app:
-
-```powershell
-.\gradlew.bat -q :tools-extractor:run --args="--pack <strings_it.json> <versione> <autori> <email> <zork1-it-N.zip>"
-.\gradlew.bat -q :tools-extractor:run --args="--index <index.json> <zork1-it-N.zip> https://github.com/MicheleLopsDev/zmachine-rebirth-translations/releases/download/zork1-it-N/zork1-it-N.zip Italiano"
-```
-
-Poi si crea la release `pagan-it-N` (N è la versione) con lo zip allegato e si fa il commit di `index.json`.
 
 **Per togliere un pacchetto** si cancella la sua release e si toglie la sua riga da `index.json`. Le app non lo vedranno più.
