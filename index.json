@@ -1,0 +1,14 @@
+{
+    "packs": [
+        {
+            "game": "pagan",
+            "release": 1,
+            "serial": "840726",
+            "language": "it",
+            "languageName": "Italiano",
+            "version": 1,
+            "url": "https://github.com/MicheleLopsDev/pagan-rebirth-translations/releases/download/pagan-it/pagan-it.zip",
+            "sha256": ""
+        }
+    ]
+}
